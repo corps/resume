@@ -14,15 +14,16 @@
         <h1 class="f3 mb2">Zach(ary) Collins</h1>
         <p class="mb3">
           "Full Stack" Software Engineer, Broad Skillset<br/> 
-          16 years professionally, 24 years hobby<br/>
-          server, infrastructure, mobile, web, native, pipeline<br/>
-          ruby, python, java, golang, rust, js, bash, haskell, perl, c<br/>
+          20 years professionally, 28 years hobby<br/>
+          web servers, pipelines, browser, native, scientific<br/>
+          python<br/>
         </p>
 
         <p>
           Bay Area, California<br/>
           <a href="mailto:recursive.cookie.jar@gmail.com">recursive.cookie.jar@gmail.com</a><br/>
            github: <a href="https://github.com/corps">github.com/corps</a><br/>
+           codeberg: <a href="https://codeberg.org/kazuya">https://codeberg.org/kazuya</a><br/>
            linkedin: <a href="https://www.linkedin.com/in/thedame/">www.linkedin.com/in/thedame/</a><br/>
         </p>
       </article>
@@ -41,17 +42,18 @@
 
           <div class="dtc mt1 bb b--black-05 v-top">
             <div class="f5 b"> UCSF </div>
-            <div> May 2020 -  </div>
+            <div> May 2020 -  May 2022</div>
 
             <p class="mt2">
-              Worked in very small team to build out The Data Library, a suite of tools for cross lab ingestion, modeling, storage, browsing, visualization, and analysis of Cytof, Single Cell and Bulk RNA Seq, and various other immunological analysis outputs.
+                Worked on the Data Library, suite of tools for data storage, modeling, browsing, and visualization of cross lab Cytof, Single Cell and Bulk RNA Seq, and other immunological datasets.
             </p>
 
               <ol>
-                  <li>Made major improvement to development team's developer UX by introducing local dockerization, robust and easy to use Makefile based build process, and github run CI and automated deployment</li>
-                  <li>Heavy work optimizing performance and reliability of storage platform and ingestion pipelines, moving very large biological data sets to and from internal and external coloborators, validating integrity and meeting various data sharing privacy requirements.</li>
-                  <li>Platform and Infrastructure work -- migrating entire existing platform from old hardware into new VMWare cluster alongside networked storage on private switch (novel due to UCSF's flat networking topology)</li>
-                  <li>Heavy UI work designing data browsers and assisted visualization workflow tools, allowing non technical scientists to activate traditional R and Python tools in their browsers.</li>
+                  <li>Worked on building out a docker deployment of services, streamlining deployment and scaling</li>
+                  <li>Unified local development with tooling for running local services with docker compose</li>
+                  <li>Worked on storage services, including scaling durable writes for huge data sets.</li>
+                  <li>UI work around basic workflows, including robust chunked upload with retry and resume.</li>
+                  <li>Analysis tooling in python R and python, unifying commonalities of separate labs.</li>
               </ol>
             </p>
           </div>
@@ -70,29 +72,18 @@
 
             <p class="mt2">
               <p>
-              Engineering Manager / IC Developer for the GDO team.<br/>
-              Working with a scrappy but brilliant team on building technological solutions to
-              hospitality operations, including grouped inventory management,
-              reservation intake via OTAs and direct bookings, accounting and charging systems with
-              many unique special cases (deposit handling, channel
-              reconciliation, etc), and integration with tools used by non technical operation teams
-              including salesforce, zendesk, siteminder, email, SMS, and MyVR.
+                Engineering Manager, maintained systems critical integrations with OTAs, inventory management, MyVR, zendesk, salesforce, and more.
+                Responsible for building out internal model of reservation, client, and operational state, while synchoronizing that across all systems
+                internal and external.
               </p>
 
-              Balanced a dizzing array of responsibilities from IC, tactical, and strategic:
 
               <ol>
-                  <li>Identified, lead, and built crucial refactorings to improve guarantees of
-                      idempotency and determinism.</li>
-                  <li>Resolving in production issues on the fly and assisting all teams in doing
-                      so.</li>
-                  <li>Planning sprints, breaking down tasks, preparing technical specifications, and
-                      leading the team to execute at their fullest.</li>
-                  <li>Working across the org to plan with other teams on: new product specification,
-                      ongoing issues, and prioritization.</li>
-                  <li>Planning and communicating with product org broadly on the strategic roadmap,
-                      ensuring that we held ourselves accountable to a challenging yet deliverable and
-                      honest vision of ourselves.</li>
+                  <li>Python internal apis used to synchronize system state and take privileged actions</li>
+                  <li>Typescript GraphQL layer for both frontend and internal cross model querying</li>
+                  <li>Sycnchronization protocols, conflict resolution, reconciliation.</li>
+                  <li>Models and constraint solvers for room assignment.</li>
+                  <li>Integration with Lyric's internal pricing models</li>
               </ol>
             </p>
 
@@ -108,12 +99,10 @@
             <div> Oct 2018 - July 2019 </div>
             <p class="mt2">
               Lead Developer, and Team Manager for the Flagship Flydata Sync Product.
-              Made many lateral improvements to a large legacy Chef / Ruby code base, including improving
-              reliability & performance as well as feature improvements.  Carefully migrated legacy infrastructure while
-              introducing Nomad, Consul, Prometheus, and other modern infra tools in support of those efforts.
-
-              Lead product team including setting sprints, and coordinating between Sales, Design,
-              and other Developers.
+              Performance and reliability for large legacy Chef / Ruby codebase, with AWS deployments, along with introducing modern
+              systems observability with prometheus.
+              
+              Keep existing customers happy with large scale Redshift syncing.
           </div>
         </div>
         <div class="dt mt3">
