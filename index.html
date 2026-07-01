@@ -7,6 +7,17 @@
       rel="stylesheet"
       href="https://unpkg.com/tachyons@4.12.0/css/tachyons.min.css"
     />
+    <style>
+      @media print {
+        .dt.mt3.lh-copy.mw7.center {
+          page-break-inside: avoid;
+          break-inside: avoid;
+        }
+        .bb.b--black-05 {
+          border-bottom: none !important;
+        }
+      }
+    </style>
   </head>
   <body>
     <div class="mw6 center lh-copy">
